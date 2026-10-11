@@ -2,30 +2,35 @@
 
 ### Junior Front-End / JavaScript Developer based in Düsseldorf, Germany 🇩🇪
 
-I'm a Junior JavaScript Developer with a strong foundation in **Front-End Development**, currently expanding into **Back-End and Full-Stack Development**.
+I'm a Junior JavaScript Developer with a strong foundation in both **Front-End and Back-End Development**.
 
-My main experience so far is with **HTML, CSS, JavaScript and TypeScript**. I have completed training in JavaScript Basics, Fundamentals, Advanced and Applications, as well as HTML/CSS and TypeScript.
+My front-end experience includes **HTML, CSS, JavaScript, TypeScript and React**, with a focus on building responsive Single Page Applications, working with APIs, authentication, routing and reusable component-based architecture.
 
-I'm currently expanding my back-end knowledge with **Node.js, Express.js, PostgreSQL, Prisma and server-side application architecture**.
+On the back end, I work with **Node.js, Express.js, PostgreSQL and Prisma**, including REST APIs, authentication and authorization, relational databases, CRUD operations and server-side application architecture.
+
+I have completed training in JavaScript Basics, Fundamentals, Advanced, Applications, HTML/CSS, TypeScript, React and JavaScript Back-End, and I continue developing my skills through practical full-stack projects.
 
 ---
 
 ## 💻 Tech Stack
 
 ### Front-End
-
-- HTML5
-- CSS3
+- React
 - JavaScript (ES6+)
 - TypeScript
+- HTML5
+- CSS3
+- Single Page Applications
+- Client-Side Routing
+- REST API Integration
+- Component-Based Architecture
+- React Hooks
+- Context API
 - DOM Manipulation
 - Responsive Design
 - Flexbox
 - Media Queries
 - Forms & Validation
-- Client-Side Routing
-- Single Page Applications
-- REST API Integration
 - Asynchronous JavaScript
 
 ### Back-End
@@ -52,6 +57,7 @@ I'm currently expanding my back-end knowledge with **Node.js, Express.js, Postgr
 - Subqueries
 - Data Aggregation
 - Transactions
+- Supabase
 
 ### Tools
 
@@ -78,10 +84,12 @@ Completed:
 - JavaScript Applications
 - HTML & CSS
 - TypeScript
+- JavaScript Back-End
+- React
 
 Currently:
 
-- JavaScript Back-End
+- React Native
 
 ---
 
@@ -142,18 +150,18 @@ A full-stack blog web application built while expanding my back-end development 
 
 ## 🎯 Currently Learning
 
-I'm currently focused on strengthening my Back-End skills and understanding how complete web applications work behind the scenes.
+I'm currently focused on strengthening my **React and Full-Stack Development** skills through practical projects.
 
-Current topics include:
+My current focus includes:
 
-- Node.js & Express.js
-- Server-side architecture
-- REST APIs
-- Authentication & Authorization
-- Relational Databases
-- PostgreSQL
-- Prisma ORM
-- Full-Stack Application Development
+- Building larger React applications
+- React Hooks and Context API
+- Authentication and protected routes
+- REST API integration
+- Full CRUD functionality
+- Front-End and Back-End integration
+- Application architecture and code organization
+- Building production-ready full-stack applications
 
 ---
 
